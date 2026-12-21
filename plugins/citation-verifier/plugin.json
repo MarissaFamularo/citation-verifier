@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "citation-verifier",
+  "version": "0.3.5",
+  "description": "Check whether the papers cited in a manuscript support the sentences that cite them.",
+  "author": {
+    "name": "Paper Trellis"
+  },
+  "homepage": "https://verify.papertrellis.com",
+  "repository": "https://github.com/MarissaFamularo/citation-verifier",
+  "license": "MIT",
+  "keywords": [
+    "citations",
+    "manuscripts",
+    "peer review",
+    "evidence",
+    "references",
+    "academic writing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Paper Trellis: Verify",
+        "shortDescription": "Check claims against sources",
+        "longDescription": "Does reference 12 support the sentence you wrote? Give Paper Trellis: Verify a draft and see the sentence beside the passage from the cited paper. Two AI reviewers read the available evidence separately. Their judgments can share the same biases. Verify checks quoted text against the source, flags possible number mismatches and disagreements, and distinguishes full text from abstracts, excerpts and missing papers. Open a local report with the claims that need attention first. Expand each entry to compare the reviewers’ reasoning. CSV and JSON exports include space for your own verdicts and notes.\n\nFor authors, students and peer reviewers. AI reviewers can both be wrong. Check the evidence before revising a claim. Use only documents you have permission to share with the service. Manuscript and source text are processed in your OpenAI session. Public paper services receive identifiers or search terms. Reports, source passages and review records are saved in your workspace.\n\nRequires a local desktop session with fresh reviewer subagents, Python 3.10 or later and writable output storage. Supports DOCX, Markdown, text and selectable PDFs. PDFs require pdftotext. Online paper lookup requires network access. No separate model API key is required.",
+        "developerName": "Paper Trellis",
+        "category": "Education & Research",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://verify.papertrellis.com",
+        "logo": "./assets/monstera.svg",
+        "composerIcon": "./assets/monstera.svg",
+        "brandColor": "#166534",
+        "defaultPrompt": [
+          "Check the first five cited sentences in my draft. Show each sentence beside the evidence from its source.",
+          "Does the paper I cited support the numbers in this paragraph?",
+          "Map every citation in my manuscript and show me the size of the review before you start checking claims."
+        ]
+      }
+    }
+  }
+}

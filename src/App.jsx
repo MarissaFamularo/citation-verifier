@@ -199,15 +199,32 @@ export default function App() {
   return (
     <main className="mx-auto max-w-5xl space-y-5 px-4 py-8">
       <header>
-        <h1 className="text-2xl font-semibold">
-          <a className="underline decoration-teal-600 decoration-2 underline-offset-4 hover:text-teal-700 dark:hover:text-teal-400" href="https://papertrellis.com" target="_blank" rel="noreferrer">Paper Trellis</a>
-          {' '}Citation Verifier
-        </h1>
+        <h1 className="text-2xl font-semibold tracking-tight">Paper Trellis: <span className="text-teal-700 dark:text-teal-400">Verify</span></h1>
         <p className="mt-1 text-sm text-stone-600 dark:text-stone-400">
-          Does each cited paper actually support the sentence that cites it? Upload a manuscript, get a model-checked table, and record your own verdict on every citation.
+          Does each paper support the sentence that cites it? Compare claims with source passages and record your own verdict.
         </p>
       </header>
 
+      <section aria-labelledby="desktop-plugin" className="flex flex-col gap-3 rounded-lg border border-teal-200 bg-teal-50 p-4 sm:flex-row sm:items-center sm:justify-between sm:gap-5 dark:border-teal-900 dark:bg-teal-950/40">
+        <div>
+          <h2 id="desktop-plugin" className="font-semibold text-teal-950 dark:text-teal-100">Use Verify in ChatGPT</h2>
+          <p className="mt-1 text-sm text-stone-700 dark:text-stone-300">
+            The free desktop plugin uses your OpenAI session. No separate API keys needed.
+          </p>
+          <p className="mt-1 text-xs text-stone-600 dark:text-stone-400">
+            Requires a compatible desktop setup. Your plan limits apply.{' '}
+            <a className="font-medium text-teal-800 underline underline-offset-2 dark:text-teal-300" href="https://github.com/MarissaFamularo/citation-verifier/blob/verify-v0.3.5/plugins/README.md" target="_blank" rel="noreferrer">How to install</a>
+          </p>
+        </div>
+        <a className="btn btn-primary shrink-0 justify-center gap-2 py-2" href="https://github.com/MarissaFamularo/citation-verifier/releases/download/verify-v0.3.5/paper-trellis-verify-0.3.5-desktop.zip" rel="noreferrer">
+          <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+          </svg>
+          Download plugin <span className="text-xs text-teal-100">ZIP · 0.3.5</span>
+        </a>
+      </section>
+
+      <h2 className="mb-2 font-semibold">Check citations in your browser</h2>
       <KeysPanel onChange={onKeysSaved} anthropicError={error === ANTHROPIC_KEY_REQUIRED ? error : ''} />
 
       <section className="panel space-y-3 p-4">

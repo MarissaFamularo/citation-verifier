@@ -27,3 +27,8 @@ dist-ssr
 .env
 .env.local
 scratch/
+
+.netlify
+
+/plugins/*.zip
+__pycache__/
