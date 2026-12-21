@@ -30,5 +30,4 @@ scratch/
 
 .netlify
 
-/plugins/*.zip
 __pycache__/
