@@ -1,8 +1,12 @@
-# Paper Trellis Citation Verifier
+# Paper Trellis: Verify
 
 A free, standalone tool from [Paper Trellis](https://papertrellis.com).
 
-**Try it: https://verify.papertrellis.com**
+**[Open the browser checker](https://verify.papertrellis.com)** · **[Download the free desktop plugin](https://github.com/MarissaFamularo/citation-verifier/releases/download/verify-v0.3.5/paper-trellis-verify-0.3.5-desktop.zip)** · [Installation guide](plugins/README.md)
+
+The desktop plugin uses your OpenAI session and needs no separate API keys. It requires a compatible local environment. Your plan and usage limits apply. The browser checker below uses your own Anthropic or TypeSafe keys.
+
+## Browser checker
 
 Does the paper a manuscript cites actually support the sentence that cites it?
 
